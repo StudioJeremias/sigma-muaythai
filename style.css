@@ -208,3 +208,4 @@ h2{font-size:clamp(2.9rem,7.4vw,6rem)}h3{font-size:clamp(1.9rem,3vw,2.7rem)}.btn
 @keyframes surge{from{opacity:0}}
 @keyframes guarda{0%,72%,100%{transform:none}84%{transform:scale(1.07)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js [data-v],.js [data-v] *,.topo *{transform:none;opacity:1!important;clip-path:none!important}.rio__in{transform:none}}
+.p{padding-top:.24em;margin-top:-.24em}
